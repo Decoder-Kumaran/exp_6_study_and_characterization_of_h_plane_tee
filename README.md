@@ -90,6 +90,14 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ---
 
+### Inferences
+
+1. When microwave power enters the **H-plane arm (Port 3)**, it splits almost equally between **Port 1 (3.2 dB)** and **Port 2 (3.1 dB)** with identical phase, validating the adder/shunt tee property.
+2. The measured VSWR values for the collinear arms are approximately **1.45**, while the auxiliary H-arm gives **1.79**, indicating a slight mismatch at the junction.
+3. The power division difference is only **0.1 dB**, showing nearly equal power distribution.
+
+---
+
 ## Precautions
 
 * Check all connections before switching on the kit.
